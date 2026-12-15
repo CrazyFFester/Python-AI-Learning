@@ -1,8 +1,11 @@
 import time
-import pytest
-from timer_contextlib import timer
-from collections.abc import Iterator, Generator, Callable
+from collections.abc import Callable, Generator, Iterator
+from contextlib import suppress
 from typing import Any
+
+import pytest
+
+from timer_contextlib import timer
 
 
 @pytest.fixture
@@ -22,6 +25,12 @@ class TestTimer:
 
     def test_prints_elapsed_on_exception(self, fake_clock, capsys) -> None:
         with pytest.raises(ZeroDivisionError), timer():
+            1 / 0
+
+        assert capsys.readouterr().out == "elapsed: 1.5000s\n"
+
+    def test_prints_elapsed_when_suppressed(self, fake_clock, capsys) -> None:
+        with suppress(ZeroDivisionError), timer():
             1 / 0
 
         assert capsys.readouterr().out == "elapsed: 1.5000s\n"
