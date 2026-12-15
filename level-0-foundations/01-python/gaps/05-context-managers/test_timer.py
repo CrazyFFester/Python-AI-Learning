@@ -19,3 +19,9 @@ class TestTimer:
         with timer():
             pass
         assert capsys.readouterr().out == "elapsed: 1.5000s\n"
+
+    def test_prints_elapsed_on_exception(self, fake_clock, capsys) -> None:
+        with pytest.raises(ZeroDivisionError), timer():
+            1 / 0
+
+        assert capsys.readouterr().out == "elapsed: 1.5000s\n"
