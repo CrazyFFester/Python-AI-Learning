@@ -10,13 +10,13 @@ My learning log on the way from Python exercises to **AI Engineer → AI Archite
 
 | Phase | When | Status |
 |-------|------|--------|
-| [Level 0 — Foundations refresh](level-0-foundations/) | Oct 2026 – mid-Feb 2027 | 🟨 CS50P problem sets submitted (final project pending), Python gaps in progress |
-| Level 1.1 — ML fundamentals | mid-Feb – Apr 2027 | ⬜ |
-| Level 1.2 — Backend engineering | May – Jun 2027 | ⬜ |
-| Level 1.3 — Deep learning with PyTorch | Summer 2027 (or Sep – Oct) | ⬜ |
-| Level 1.4 — LLM engineering | Sep – Nov 2027 | ⬜ |
-| Level 1.5 — Low-level C/CUDA project | Summer 2027 or Q1 2028 | ⬜ |
-| DSA — NeetCode 150 | All year: 40 by Feb 2027, 100–120 by Dec 2027 | ⬜ |
+| [Level 0 — Foundations refresh](level-0-foundations/) | Oct 2026 – ~Mar 2027 | 🟨 Python ✅ (CS50P final project pending), SQL in progress |
+| Level 1.1 — ML fundamentals | Mar – May 2027 | ⬜ |
+| Level 1.2 — Backend engineering | Jun – mid-Jul 2027 | ⬜ |
+| Level 1.3 — LLM engineering | mid-Jul – Oct 2027 | ⬜ |
+| Level 1.4 — Deep learning compact | Nov – mid-Dec 2027 | ⬜ |
+| Bonus — Low-level C/CUDA project | when time allows | ⬜ |
+| DSA — NeetCode 150 | All year: 40 by Feb 2027, 100–120 by Dec 2027 | 🟨 |
 
 ## Repository layout
 
@@ -58,7 +58,7 @@ uv run pytest level-0-foundations/01-python/cs50p/week-7-regex
 
 ## Weekly grid
 
-19 pomodoros a week (25/3), about 8 h of focused work: 7 Learn, 6 Build, 5 DSA, 1 Read.
+19 pomodoros a week (25/5), about 8 h of focused work: 7 Learn, 6 Build, 5 DSA, 1 Read.
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |-----|-----|-----|-----|-----|-----|-----|
