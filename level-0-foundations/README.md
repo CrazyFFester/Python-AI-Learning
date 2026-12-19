@@ -1,11 +1,11 @@
 # Level 0 — Foundations refresh
 
-Oct 2026 – mid-Feb 2027, about 15 weeks of Learn slots. Studied at UOWD but faded, so every module stays, with course notes as a fast second pass.
+Oct 2026 – ~Mar 2027, about 15 weeks of Learn slots (Python ran two weeks long, plus the exam pause). Studied at UOWD but faded, so every module stays, with course notes as a fast second pass.
 
 | # | Module | Weeks | Main resource | Status |
 |---|--------|-------|---------------|--------|
-| 01 | [Python core and tooling](01-python/) | 2 (+2) | [CS50P](01-python/cs50p/) ✅ (all problems submitted, final project pending), then [gaps](01-python/gaps/) | 🟨 |
-| 02 | [SQL](02-sql/) | 2 | SQLBolt, LeetCode Top SQL 50 | ⬜ |
+| 01 | [Python core and tooling](01-python/) | 2 (+2) | [CS50P](01-python/cs50p/) ✅ (all problems submitted, final project pending, July 2027), then [gaps](01-python/gaps/) (the rest just-in-time) | ✅ |
+| 02 | [SQL](02-sql/) | 2 | SQLBolt, LeetCode Top SQL 50 | 🟨 |
 | 03 | [NumPy, Pandas, plots](03-data-stack/) | 2 | Kaggle Pandas, Kaggle Data Visualization | ⬜ |
 | 04 | [Linear algebra](04-linear-algebra/) | 2 | 3Blue1Brown, Essence of Linear Algebra | ⬜ |
 | 05 | [Calculus](05-calculus/) | 1 | 3Blue1Brown, Essence of Calculus | ⬜ |

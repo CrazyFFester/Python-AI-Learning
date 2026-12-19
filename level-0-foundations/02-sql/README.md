@@ -6,6 +6,13 @@
 - **Reference:** [Mode SQL tutorial](https://mode.com/sql-tutorial/).
 - **Focus:** JOIN, GROUP BY, subqueries, window functions, index basics. Think in sets, not loops.
 
+## Progress
+
+| Source | Status |
+|--------|--------|
+| SQLBolt | 🟨 |
+| LeetCode Top SQL 50 | ⬜ |
+
 ## Layout
 
 ```
