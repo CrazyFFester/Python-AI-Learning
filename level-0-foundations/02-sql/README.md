@@ -10,8 +10,8 @@
 
 | Source | Status |
 |--------|--------|
-| SQLBolt | 🟨 |
-| LeetCode Top SQL 50 | ⬜ |
+| SQLBolt | ✅ |
+| LeetCode Top SQL 50 | 🟨 12/50 |
 
 ## Layout
 
