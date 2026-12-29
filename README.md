@@ -16,7 +16,7 @@ My learning log on the way from Python exercises to **AI Engineer → AI Archite
 | Level 1.3 — LLM engineering | v1 Jan – Feb 2027, v2 by mid-Aug 2027 | ⬜ |
 | Level 1.4 — Deep learning compact | Nov 2027 – Jan 2028 | ⬜ |
 | Bonus — Low-level C/CUDA project | when time allows | ⬜ |
-| DSA — NeetCode 150 | All year: 40 by Feb 2027, 100–120 by Dec 2027 | 🟨 |
+| [DSA — NeetCode 150](dsa/) | All year: 40 by Feb 2027, 100–120 by Dec 2027 | 🟨 22 solved |
 
 ## Repository layout
 
@@ -30,12 +30,17 @@ level-0-foundations/
 ├── 04-linear-algebra/
 ├── 05-calculus/
 └── 06-probability-statistics/
+dsa/                              NeetCode 150, <pattern>/NNNN_problem_slug.py
+├── arrays-and-hashing/
+├── sliding-window/
+├── stack/
+└── two-pointers/
 scripts/
 └── submit_cs50p.sh               submit50 for every CS50P problem
 pyproject.toml, uv.lock           one uv project for the whole repo (Python 3.13)
 ```
 
-Planned as they start: `level-1-junior/` (one folder per module) and `dsa/` (NeetCode, one folder per pattern).
+Planned: `level-1-junior/` (one folder per module), created when Level 1 starts.
 
 ### Where things go
 

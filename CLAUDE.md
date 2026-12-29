@@ -10,7 +10,7 @@ level-0-foundations/
 ├── 01-python/gaps/NN-topic/                  topics CS50P skipped (decorators, generators, ...)
 ├── 02-sql/ … 06-probability-statistics/      remaining Level 0 modules
 level-1-junior/NN-module/                     created when Level 1 starts
-dsa/<pattern>/                                NeetCode 150, created when DSA starts
+dsa/<pattern>/                                NeetCode 150, one file per problem, pattern in kebab-case
 scripts/submit_cs50p.sh                       submit50 for every CS50P problem (POSIX sh)
 ```
 
@@ -25,7 +25,7 @@ scripts/submit_cs50p.sh                       submit50 for every CS50P problem (
 
 - Course exercises and drills: `level-N-*/NN-module/<source>/`, one subfolder per source (course, book, problem set), named after it.
 - Topics a course skipped: `level-N-*/NN-module/gaps/NN-topic/`.
-- DSA problems: `dsa/<pattern>/`.
+- DSA problems: `dsa/<pattern>/NNNN_problem_slug.py` (LeetCode number, 4 digits); problem link as the first `#` line, `# Time O(...), Space O(...)` as the second. Only my own solutions, copied verbatim from the Obsidian DSA notes.
 - Portfolio projects (Dubai Property Analytics and others): separate repos, only linked from the README.
 - Theory notes go to Obsidian and definitions/formulas to Anki, never into this repo.
 - SQL: one query per `.sql` file, problem link as the first `--` line; LeetCode files named `NNNN-problem-slug.sql`.
