@@ -11,7 +11,7 @@
 | Source | Status |
 |--------|--------|
 | SQLBolt | ✅ |
-| LeetCode Top SQL 50 | 🟨 16/50 |
+| LeetCode Top SQL 50 | 🟨 20/50 |
 
 ## Layout
 
