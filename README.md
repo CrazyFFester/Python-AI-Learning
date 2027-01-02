@@ -16,7 +16,7 @@ My learning log on the way from Python exercises to **AI Engineer → AI Archite
 | Level 1.3 — LLM engineering | v1 Jan – Feb 2027, v2 by mid-Aug 2027 | ⬜ |
 | Level 1.4 — Deep learning compact | Nov 2027 – Jan 2028 | ⬜ |
 | Bonus — Low-level C/CUDA project | when time allows | ⬜ |
-| [DSA — NeetCode 150](dsa/) | All year: 40 by Feb 2027, 100–120 by Dec 2027 | 🟨 22 solved |
+| [DSA — NeetCode 150](dsa/) | All year: 40 by Feb 2027, 100–120 by Dec 2027 | 🟨 25 solved |
 
 ## Repository layout
 
